@@ -1,0 +1,1 @@
+This project uses Support Vector Regression (SVR) from scikit-learn to predict a football player's match rating (out of 10) based on their goals scored and other performance metrics.
